@@ -47,14 +47,12 @@ License along with VisiLibity.  If not, see <http://www.gnu.org/licenses/>.
 
 //Uncomment these lines when compiling under
 //Microsoft Visual Studio
-/*
+
 #include <limits>
-#define NAN std::numeric_limits<double>::quiet_NaN()
-#define INFINITY std::numeric_limits<double>::infinity()
 #define M_PI 3.141592653589793238462643
 #define and &&
 #define or ||
-*/
+// uncomment end
 
 #include <cmath>      //math functions in std namespace
 #include <vector>
